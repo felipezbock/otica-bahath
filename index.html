@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ótica Bahath Eyewear — Guaporé-RS</title>
+<meta name="description" content="Ótica Bahath em Guaporé-RS. Óculos de grau, óculos de sol e lentes oftálmicas com atendimento personalizado e marcas premium. Há mais de 10 anos transformando olhares.">
+<meta property="og:title" content="Ótica Bahath Eyewear — Guaporé-RS">
+<meta property="og:description" content="Óculos de grau, sol e lentes oftálmicas em Guaporé-RS. Atendimento humanizado, marcas como Versace, Furla e Calvin Klein. Orçamento sem compromisso.">
+<meta property="og:image" content="fachada.jpg">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1C2B5E;
+    --navy-deep: #111A3D;
+    --blue-mid: #2A4A8F;
+    --gold: #C8A96E;
+    --gold-light: #E8C98A;
+    --white: #FFFFFF;
+    --off-white: #F7F5F0;
+    --text-dark: #1A1A2E;
+    --text-muted: #7A7A9A;
+    --glass: rgba(255,255,255,0.06);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--off-white);
+    color: var(--text-dark);
+    overflow-x: hidden;
+  }
+
+  /* ── TOPBAR ── */
+  .topbar {
+    background: var(--navy-deep);
+    color: var(--gold-light);
+    text-align: center;
+    padding: 9px 20px;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .topbar span { opacity: 0.6; margin: 0 12px; }
+
+  /* ── NAVBAR ── */
+  nav {
+    background: var(--navy);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 5%;
+    height: 70px;
+    box-shadow: 0 2px 24px rgba(0,0,0,0.25);
+  }
+
+  .nav-logo img {
+    height: 44px;
+    object-fit: contain;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--gold-light); }
+
+  .nav-cta {
+    background: var(--gold);
+    color: var(--navy-deep);
+    padding: 10px 22px;
+    border-radius: 2px;
+    font-size: 11px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+    white-space: nowrap;
+  }
+  .nav-cta:hover { background: var(--gold-light); transform: translateY(-1px); }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--navy);
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 60% 80% at 70% 50%, rgba(40,70,160,0.35) 0%, transparent 60%),
+      radial-gradient(ellipse 40% 40% at 20% 80%, rgba(200,169,110,0.08) 0%, transparent 50%);
+  }
+
+  /* subtle infinity pattern */
+  .hero::after {
+    content: '';
+    position: absolute;
+    right: -5%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 55vw;
+    height: 55vw;
+    max-width: 700px;
+    max-height: 700px;
+    background-image: url('logo.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    opacity: 0.04;
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 80px 8% 80px 8%;
+    max-width: 680px;
+  }
+
+  .hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 28px;
+  }
+
+  .hero-eyebrow-line {
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+  }
+
+  .hero-eyebrow-text {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(48px, 7vw, 86px);
+    font-weight: 300;
+    color: var(--white);
+    line-height: 1.05;
+    margin-bottom: 10px;
+  }
+
+  .hero h1 em {
+    font-style: italic;
+    color: var(--gold-light);
+  }
+
+  .hero-city {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(16px, 2.5vw, 22px);
+    color: rgba(255,255,255,0.55);
+    font-weight: 300;
+    letter-spacing: 0.06em;
+    margin-bottom: 30px;
+  }
+
+  .hero-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255,255,255,0.07);
+    border: 1px solid rgba(200,169,110,0.2);
+    padding: 9px 18px;
+    border-radius: 2px;
+    margin-bottom: 36px;
+  }
+
+  .stars { color: var(--gold); font-size: 14px; letter-spacing: 2px; }
+  .rating-text { color: rgba(255,255,255,0.75); font-size: 12px; letter-spacing: 0.1em; }
+
+  .hero-desc {
+    color: rgba(255,255,255,0.65);
+    font-size: 15px;
+    line-height: 1.75;
+    margin-bottom: 44px;
+    max-width: 520px;
+    font-weight: 300;
+  }
+
+  .hero-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--gold);
+    color: var(--navy-deep);
+    padding: 15px 34px;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: all 0.25s;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .btn-primary:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(200,169,110,0.3); }
+
+  .btn-secondary {
+    border: 1px solid rgba(255,255,255,0.3);
+    color: var(--white);
+    padding: 15px 34px;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: all 0.25s;
+  }
+  .btn-secondary:hover { border-color: var(--gold); color: var(--gold); }
+
+  .hero-image-side {
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 42%;
+    overflow: hidden;
+  }
+
+  .hero-image-side img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    opacity: 0.45;
+    mix-blend-mode: luminosity;
+  }
+
+  .hero-image-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, var(--navy) 0%, transparent 40%, transparent 70%, var(--navy) 100%);
+  }
+
+  /* ── BRANDS STRIP ── */
+  .brands-strip {
+    background: var(--navy-deep);
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    overflow: hidden;
+    border-bottom: 1px solid rgba(200,169,110,0.12);
+  }
+
+  .brands-label {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    font-weight: 500;
+    padding-right: 14px;
+    border-right: 1px solid rgba(200,169,110,0.25);
+  }
+
+  .brands-list {
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+  }
+
+  .brands-list span {
+    color: rgba(255,255,255,0.45);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    font-weight: 400;
+    white-space: nowrap;
+  }
+
+  /* ── SECTION BASE ── */
+  section { padding: 90px 8%; }
+
+  .section-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+  .section-label-line { width: 30px; height: 1px; background: var(--gold); }
+  .section-label-text { color: var(--gold); font-size: 10px; letter-spacing: 0.24em; text-transform: uppercase; font-weight: 600; }
+
+  .section-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(34px, 5vw, 54px);
+    font-weight: 300;
+    color: var(--navy);
+    line-height: 1.1;
+    margin-bottom: 16px;
+  }
+  .section-title em { font-style: italic; color: var(--blue-mid); }
+
+  .section-sub {
+    color: var(--text-muted);
+    font-size: 15px;
+    line-height: 1.7;
+    max-width: 540px;
+    font-weight: 300;
+  }
+
+  /* ── DIFERENCIAIS ── */
+  .diferenciais { background: var(--white); }
+
+  .diferenciais-header { margin-bottom: 60px; }
+
+  .diferenciais-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2px;
+  }
+
+  .dif-card {
+    background: var(--off-white);
+    padding: 44px 36px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s;
+  }
+  .dif-card:hover { transform: translateY(-4px); }
+  .dif-card:hover .dif-card-bg { opacity: 1; }
+
+  .dif-card-bg {
+    position: absolute;
+    inset: 0;
+    background: var(--navy);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .dif-card-content { position: relative; z-index: 2; }
+
+  .dif-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 52px;
+    font-weight: 300;
+    color: rgba(28,43,94,0.08);
+    line-height: 1;
+    margin-bottom: 20px;
+    transition: color 0.3s;
+  }
+  .dif-card:hover .dif-number { color: rgba(200,169,110,0.15); }
+
+  .dif-icon {
+    font-size: 26px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .dif-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--navy);
+    margin-bottom: 10px;
+    transition: color 0.3s;
+  }
+  .dif-card:hover .dif-title { color: var(--gold-light); }
+
+  .dif-text {
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: var(--text-muted);
+    font-weight: 300;
+    transition: color 0.3s;
+  }
+  .dif-card:hover .dif-text { color: rgba(255,255,255,0.65); }
+
+  /* ── SERVIÇOS ── */
+  .servicos { background: var(--navy); }
+  .servicos .section-title { color: var(--white); }
+  .servicos .section-sub { color: rgba(255,255,255,0.55); }
+
+  .servicos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    margin-top: 56px;
+    background: rgba(255,255,255,0.06);
+  }
+
+  .serv-item {
+    background: rgba(255,255,255,0.03);
+    padding: 44px 36px;
+    border: 1px solid rgba(255,255,255,0.04);
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+  }
+  .serv-item:hover { background: rgba(200,169,110,0.07); }
+  .serv-item::before {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--gold);
+    transform: scaleX(0);
+    transition: transform 0.3s;
+  }
+  .serv-item:hover::before { transform: scaleX(1); }
+
+  .serv-icon { font-size: 32px; margin-bottom: 18px; display: block; }
+
+  .serv-title {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 24px;
+    font-weight: 400;
+    color: var(--white);
+    margin-bottom: 10px;
+  }
+
+  .serv-text {
+    font-size: 13px;
+    color: rgba(255,255,255,0.5);
+    line-height: 1.7;
+    font-weight: 300;
+  }
+
+  /* ── GALERIA ── */
+  .galeria { background: var(--off-white); }
+
+  .galeria-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 280px 280px;
+    gap: 6px;
+    margin-top: 56px;
+  }
+
+  .gal-item {
+    overflow: hidden;
+    position: relative;
+  }
+  .gal-item:first-child { grid-row: 1 / 3; }
+
+  .gal-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s;
+    filter: saturate(0.85);
+  }
+  .gal-item:hover img { transform: scale(1.05); filter: saturate(1); }
+
+  .gal-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(17,26,61,0.5) 0%, transparent 50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+  .gal-item:hover .gal-overlay { opacity: 1; }
+
+  /* ── AVALIAÇÕES ── */
+  .avaliacoes { background: var(--white); }
+
+  .aval-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 56px;
+    flex-wrap: wrap;
+    gap: 24px;
+  }
+
+  .aval-score {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .score-number {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 72px;
+    font-weight: 300;
+    color: var(--navy);
+    line-height: 1;
+  }
+
+  .score-details { display: flex; flex-direction: column; gap: 4px; }
+  .score-stars { color: var(--gold); font-size: 20px; letter-spacing: 3px; }
+  .score-count { color: var(--text-muted); font-size: 13px; letter-spacing: 0.08em; }
+
+  .aval-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .aval-card {
+    background: var(--off-white);
+    padding: 32px 28px;
+    border-left: 2px solid var(--gold);
+    position: relative;
+  }
+
+  .aval-quote-mark {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 72px;
+    color: var(--gold);
+    opacity: 0.15;
+    line-height: 0.7;
+    margin-bottom: 14px;
+  }
+
+  .aval-text {
+    font-size: 14px;
+    line-height: 1.75;
+    color: var(--text-dark);
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    margin-bottom: 20px;
+  }
+
+  .aval-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .aval-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: var(--navy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white);
+    font-size: 13px;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+
+  .aval-name {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--navy);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+  .aval-date { font-size: 11px; color: var(--text-muted); margin-top: 2px; }
+
+  .aval-stars { color: var(--gold); font-size: 12px; letter-spacing: 2px; margin-bottom: 16px; }
+
+  /* ── LOCALIZAÇÃO ── */
+  .localizacao {
+    background: var(--navy-deep);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding: 0;
+  }
+
+  .loc-info {
+    padding: 80px 8%;
+  }
+
+  .loc-info .section-title { color: var(--white); margin-bottom: 36px; }
+
+  .loc-detail {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 28px;
+    align-items: flex-start;
+  }
+
+  .loc-detail-icon {
+    color: var(--gold);
+    font-size: 18px;
+    margin-top: 2px;
+    flex-shrink: 0;
+  }
+
+  .loc-detail-content {}
+
+  .loc-detail-label {
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.4);
+    margin-bottom: 4px;
+    font-weight: 500;
+  }
+
+  .loc-detail-value {
+    color: rgba(255,255,255,0.85);
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
+  .horarios-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 20px;
+  }
+
+  .hora-item { display: flex; flex-direction: column; }
+  .hora-dia { font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.4); font-weight: 500; }
+  .hora-time { color: rgba(255,255,255,0.8); font-size: 13px; font-weight: 300; }
+
+  .loc-map {
+    position: relative;
+    min-height: 500px;
+    background: var(--navy);
+    overflow: hidden;
+  }
+
+  .loc-map iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    position: absolute;
+    inset: 0;
+    filter: saturate(0.5) invert(0.85) hue-rotate(180deg);
+  }
+
+  /* ── CTA FINAL ── */
+  .cta-final {
+    background: var(--off-white);
+    text-align: center;
+    padding: 100px 8%;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cta-final::before {
+    content: '"';
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 400px;
+    color: rgba(28,43,94,0.04);
+    line-height: 1;
+    pointer-events: none;
+  }
+
+  .cta-final .section-label { justify-content: center; }
+
+  .cta-final .section-title {
+    max-width: 700px;
+    margin: 0 auto 16px;
+    font-size: clamp(36px, 5vw, 58px);
+  }
+
+  .cta-quote {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-style: italic;
+    color: var(--text-muted);
+    max-width: 560px;
+    margin: 0 auto 48px;
+    line-height: 1.6;
+  }
+  .cta-quote cite { display: block; font-size: 13px; font-style: normal; color: var(--navy); opacity: 0.6; margin-top: 10px; letter-spacing: 0.1em; }
+
+  .cta-actions {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .btn-dark {
+    background: var(--navy);
+    color: var(--white);
+    padding: 16px 40px;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 2px;
+    transition: all 0.25s;
+  }
+  .btn-dark:hover { background: var(--navy-deep); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(17,26,61,0.25); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--navy-deep);
+    padding: 56px 8% 28px;
+    border-top: 1px solid rgba(200,169,110,0.12);
+  }
+
+  .footer-top {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    margin-bottom: 28px;
+  }
+
+  .footer-brand img { height: 46px; margin-bottom: 16px; }
+  .footer-brand p { color: rgba(255,255,255,0.45); font-size: 13px; font-weight: 300; line-height: 1.7; max-width: 280px; }
+
+  .footer-col-title {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: 18px;
+  }
+
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 10px; }
+  .footer-links a { color: rgba(255,255,255,0.5); text-decoration: none; font-size: 13px; font-weight: 300; transition: color 0.2s; }
+  .footer-links a:hover { color: var(--gold-light); }
+
+  .footer-contact-item {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+    color: rgba(255,255,255,0.5);
+    font-size: 13px;
+    font-weight: 300;
+  }
+  .footer-contact-item span:first-child { color: var(--gold); }
+
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .footer-copy { color: rgba(255,255,255,0.25); font-size: 11px; letter-spacing: 0.08em; }
+
+  .footer-social a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    color: rgba(255,255,255,0.4);
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    text-decoration: none;
+    transition: color 0.2s;
+    text-transform: uppercase;
+  }
+  .footer-social a:hover { color: var(--gold); }
+
+  /* ── WHATSAPP FLUTUANTE ── */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 999;
+  }
+
+  .whatsapp-float a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #25D366;
+    color: white;
+    padding: 14px 22px 14px 18px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    box-shadow: 0 6px 28px rgba(37,211,102,0.4);
+    animation: pulse-green 2.5s infinite;
+    transition: transform 0.2s;
+  }
+  .whatsapp-float a:hover { transform: scale(1.04); }
+
+  .wa-icon { font-size: 22px; }
+
+  @keyframes pulse-green {
+    0%, 100% { box-shadow: 0 6px 28px rgba(37,211,102,0.4); }
+    50% { box-shadow: 0 6px 40px rgba(37,211,102,0.7); }
+  }
+
+  /* ── DIVIDER ── */
+  .gold-divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--gold), transparent);
+    opacity: 0.3;
+    margin: 0 8%;
+  }
+
+  /* ── MODELOS GRID ── */
+  .modelos-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
+    margin-top: 40px;
+  }
+
+  .modelo-item {
+    overflow: hidden;
+    height: 380px;
+  }
+
+  .modelo-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.5s;
+    filter: saturate(0.9);
+  }
+  .modelo-item:hover img { transform: scale(1.04); filter: saturate(1); }
+
+  /* ── GALERIA 2 FOTOS ── */
+  .galeria-dois {
+    grid-template-columns: 1fr 1fr !important;
+    grid-template-rows: 420px !important;
+  }
+  .galeria-dois .gal-item:first-child { grid-row: auto !important; }
+
+  /* ── TABLET (≤900px) ── */
+  @media (max-width: 900px) {
+    /* nav */
+    .nav-links { display: none; }
+
+    /* hero */
+    .hero { min-height: auto; }
+    .hero-image-side { width: 100%; opacity: 0.12; }
+    .hero-content { max-width: 100%; padding: 70px 6% 60px; }
+
+    /* brands */
+    .brands-strip { flex-wrap: wrap; gap: 8px; }
+
+    /* diferenciais */
+    .diferenciais-grid { grid-template-columns: 1fr 1fr; }
+
+    /* serviços */
+    .servicos-grid { grid-template-columns: 1fr; }
+
+    /* modelos */
+    .modelos-grid { grid-template-columns: 1fr 1fr; }
+    .modelo-item { height: 260px; }
+
+    /* galeria */
+    .galeria-grid { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
+    .gal-item:first-child { grid-row: auto; }
+    .galeria-dois { grid-template-columns: 1fr !important; grid-template-rows: auto !important; }
+    .galeria-dois .gal-item { height: 280px; }
+
+    /* avaliações */
+    .aval-header { flex-direction: column; align-items: flex-start; }
+    .aval-grid { grid-template-columns: 1fr; }
+
+    /* localização */
+    .localizacao { grid-template-columns: 1fr; }
+    .loc-map { min-height: 300px; position: relative; }
+
+    /* footer */
+    .footer-top { grid-template-columns: 1fr; gap: 28px; }
+    .footer-bottom { flex-direction: column; align-items: flex-start; gap: 8px; }
+  }
+
+  /* ── MOBILE (≤600px) ── */
+  @media (max-width: 600px) {
+    /* geral */
+    section { padding: 56px 5%; }
+
+    /* topbar */
+    .topbar { font-size: 11px; letter-spacing: 0.1em; padding: 8px 16px; }
+
+    /* nav */
+    nav { padding: 0 5%; height: 60px; }
+    .nav-logo img { height: 36px; }
+    .nav-cta { padding: 8px 14px; font-size: 10px; }
+
+    /* hero */
+    .hero-content { padding: 56px 5% 48px; }
+    .hero-eyebrow { margin-bottom: 20px; }
+    .hero h1 { font-size: 42px; }
+    .hero-city { font-size: 14px; margin-bottom: 20px; }
+    .hero-desc { font-size: 14px; margin-bottom: 32px; }
+    .hero-actions { flex-direction: column; gap: 10px; }
+    .btn-primary, .btn-secondary { width: 100%; text-align: center; justify-content: center; padding: 14px 20px; }
+
+    /* brands */
+    .brands-strip { flex-direction: column; align-items: flex-start; gap: 10px; padding: 16px 5%; }
+    .brands-list { gap: 16px; flex-wrap: wrap; }
+
+    /* diferenciais */
+    .diferenciais-grid { grid-template-columns: 1fr; }
+    .dif-card { padding: 32px 24px; }
+
+    /* serviços */
+    .serv-item { padding: 28px 24px; }
+
+    /* modelos */
+    .modelos-grid { grid-template-columns: 1fr; }
+    .modelo-item { height: 320px; }
+
+    /* galeria */
+    .galeria-grid { grid-template-columns: 1fr; }
+    .galeria-dois .gal-item { height: 240px; }
+
+    /* avaliações */
+    .aval-card { padding: 24px 20px; }
+
+    /* localização */
+    .loc-info { padding: 56px 5%; }
+    .loc-map { min-height: 260px; }
+
+    /* cta final */
+    .cta-actions { flex-direction: column; gap: 10px; }
+    .btn-primary, .btn-dark { width: 100%; text-align: center; justify-content: center; }
+
+    /* footer */
+    .footer-brand p { max-width: 100%; }
+    .footer-copy { font-size: 10px; }
+
+    /* whatsapp flutuante */
+    .whatsapp-float { bottom: 16px; right: 16px; }
+    .whatsapp-float a { padding: 12px 16px; font-size: 11px; }
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Optician",
+  "name": "Ótica Bahath Eyewear",
+  "image": "fachada.jpg",
+  "description": "Ótica em Guaporé-RS com mais de 10 anos de experiência. Óculos de grau, óculos de sol e lentes oftálmicas com atendimento humanizado e marcas premium.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Av. Silvio Sanson, 1099 – Sala 4 – Centro",
+    "addressLocality": "Guaporé",
+    "addressRegion": "RS",
+    "postalCode": "99200-000",
+    "addressCountry": "BR"
+  },
+  "telephone": "+55-54-99913-7652",
+  "openingHours": [
+    "Mo-Fr 08:45-11:45",
+    "Mo-Fr 13:30-18:30",
+    "Sa 08:30-11:45"
+  ],
+  "sameAs": ["https://www.instagram.com/oticabahath/"],
+  "priceRange": "$$"
+}
+</script>
+</head>
+<body>
+
+<!-- TOPBAR -->
+<div class="topbar">
+  Atendimento humanizado <span>·</span> Marcas premium selecionadas <span>·</span> Mais de 10 anos transformando olhares em Guaporé
+</div>
+
+<!-- NAVBAR -->
+<nav>
+  <a href="#" class="nav-logo">
+    <img src="logo.png" alt="Ótica Bahath Eyewear">
+  </a>
+  <ul class="nav-links">
+    <li><a href="#diferenciais">Diferenciais</a></li>
+    <li><a href="#servicos">Nossos Produtos</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#avaliacoes">Avaliações</a></li>
+    <li><a href="#localizacao">Localização</a></li>
+  </ul>
+  <a href="https://wa.me/5554999137652?text=Ol%C3%A1%2C+vim+do+site!+Quero+conhecer+mais+sobre+a+%C3%93tica+Bahath." class="nav-cta" target="_blank">
+    Falar no WhatsApp
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-image-side">
+    <img src="hero.jpg" alt="Ótica Bahath Guaporé-RS">
+    <div class="hero-image-overlay"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-line"></div>
+      <span class="hero-eyebrow-text">Ótica Bahath Eyewear · Guaporé-RS</span>
+    </div>
+
+    <h1>Ótica em Guaporé</h1>
+
+    <p class="hero-city">Transformamos o seu olhar há mais de 10 anos</p>
+
+    <p class="hero-desc">
+      Óculos de grau, óculos de sol e lentes oftálmicas de qualidade, com curadoria de marcas reconhecidas e atendimento que faz você se sentir pessoa — não apenas mais um cliente.
+    </p>
+
+    <div class="hero-actions">
+      <a href="https://wa.me/5554999137652?text=Ol%C3%A1%2C+vim+do+site!+Quero+conhecer+mais+sobre+a+%C3%93tica+Bahath." class="btn-primary" target="_blank">
+        💬 Falar no WhatsApp
+      </a>
+      <a href="#servicos" class="btn-secondary">Nossos Produtos</a>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS STRIP -->
+<div class="brands-strip">
+  <span class="brands-label">Marcas</span>
+  <div class="brands-list">
+    <span>Versace</span>
+    <span>Furla</span>
+    <span>Calvin Klein</span>
+    <span>Carolina Herrera</span>
+    <span>Carrera</span>
+    <span>Ferragamo</span>
+    <span>Just Cavalli</span>
+    <span>& outras</span>
+  </div>
+</div>
+
+<!-- DIFERENCIAIS -->
+<section class="diferenciais" id="diferenciais">
+  <div class="diferenciais-header">
+    <div class="section-label">
+      <div class="section-label-line"></div>
+      <span class="section-label-text">Por que a Bahath</span>
+    </div>
+    <h2 class="section-title">Ótica Bahath: atendimento<br>que vai além dos óculos</h2>
+    <p class="section-sub">Cada cliente merece atenção individual. Aqui você não é apenas mais um cliente, é tratado como pessoa.</p>
+  </div>
+
+  <div class="diferenciais-grid">
+    <div class="dif-card">
+      <div class="dif-card-bg"></div>
+      <div class="dif-card-content">
+        <div class="dif-number">01</div>
+        <span class="dif-icon">🤝</span>
+        <div class="dif-title">Atendimento humanizado</div>
+        <p class="dif-text">Há tempo para conversar, trocar ideias e entender o que você realmente precisa. Aqui você compra uma experiência de atendimento.</p>
+      </div>
+    </div>
+
+    <div class="dif-card">
+      <div class="dif-card-bg"></div>
+      <div class="dif-card-content">
+        <div class="dif-number">02</div>
+        <span class="dif-icon">👁️</span>
+        <div class="dif-title">Curadoria de marcas premium</div>
+        <p class="dif-text">Seleção criteriosa com Versace, Furla, Calvin Klein, Carrera, Ferragamo, Just Cavalli e Carolina Herrera — entre outras.</p>
+      </div>
+    </div>
+
+    <div class="dif-card">
+      <div class="dif-card-bg"></div>
+      <div class="dif-card-content">
+        <div class="dif-number">03</div>
+        <span class="dif-icon">✨</span>
+        <div class="dif-title">Olhar sensível às suas necessidades</div>
+        <p class="dif-text">A equipe identifica o que combina com você — seu estilo de vida, suas necessidades visuais e sua personalidade.</p>
+      </div>
+    </div>
+
+    <div class="dif-card">
+      <div class="dif-card-bg"></div>
+      <div class="dif-card-content">
+        <div class="dif-number">04</div>
+        <span class="dif-icon">🏆</span>
+        <div class="dif-title">10+ anos em Guaporé</div>
+        <p class="dif-text">Mais de uma década de tradição, confiança e relacionamentos duradouros com clientes que só trabalham com a Bahath.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="gold-divider"></div>
+
+<!-- SERVIÇOS -->
+<section class="servicos" id="servicos">
+  <div class="section-label">
+    <div class="section-label-line"></div>
+    <span class="section-label-text" style="color:var(--gold)">Nossos Produtos</span>
+  </div>
+  <h2 class="section-title">Óculos de grau, sol<br><em>e lentes em Guaporé</em></h2>
+  <p class="section-sub">Soluções ópticas completas com produtos de qualidade e atenção personalizada.</p>
+
+  <div class="servicos-grid">
+    <div class="serv-item">
+      <span class="serv-icon">🕶️</span>
+      <div class="serv-title">Óculos de Sol</div>
+      <p class="serv-text">Armações e lentes solares das melhores marcas do mercado, com proteção UV e estilo.</p>
+    </div>
+    <div class="serv-item">
+      <span class="serv-icon">🔬</span>
+      <div class="serv-title">Óculos de Grau</div>
+      <p class="serv-text">Ampla seleção de armações nacionais e importadas para todos os gostos e necessidades visuais.</p>
+    </div>
+    <div class="serv-item">
+      <span class="serv-icon">💎</span>
+      <div class="serv-title">Lentes Oftálmicas</div>
+      <p class="serv-text">Lentes selecionadas com qualidade superior para garantir conforto visual e durabilidade.</p>
+    </div>
+  </div>
+
+  <div class="modelos-grid">
+    <div class="modelo-item">
+      <img src="modelo1.jpg" alt="Óculos de sol Ótica Bahath em Guaporé-RS">
+    </div>
+    <div class="modelo-item">
+      <img src="modelo2.jpg" alt="Armações femininas Ótica Bahath Guaporé-RS">
+    </div>
+    <div class="modelo-item">
+      <img src="modelo3.jpg" alt="Óculos sol Ótica Bahath Guaporé-RS">
+    </div>
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="galeria" id="galeria">
+  <div class="section-label">
+    <div class="section-label-line"></div>
+    <span class="section-label-text">Nosso espaço</span>
+  </div>
+  <h2 class="section-title">Um ambiente<br><em>pensado para você</em></h2>
+
+  <div class="galeria-grid galeria-dois">
+    <div class="gal-item">
+      <img src="fachada-nova.jpg" alt="Fachada Ótica Bahath Guaporé-RS">
+      <div class="gal-overlay"></div>
+    </div>
+    <div class="gal-item">
+      <img src="phoenix.jpg" alt="Centro Empresarial Phoenix — Ótica Bahath Guaporé-RS">
+      <div class="gal-overlay"></div>
+    </div>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES -->
+<section class="avaliacoes" id="avaliacoes">
+  <div class="aval-header">
+    <div>
+      <div class="section-label">
+        <div class="section-label-line"></div>
+        <span class="section-label-text">O que dizem nossos clientes</span>
+      </div>
+      <h2 class="section-title">Depoimentos de clientes<br><em>da nossa ótica</em></h2>
+    </div>
+  </div>
+
+  <div class="aval-grid">
+    <div class="aval-card">
+      <div class="aval-quote-mark">"</div>
+      <div class="aval-stars">★★★★★</div>
+      <p class="aval-text">Merecem mais que 5 estrelas! Um atendimento de excelência, com cuidado e acolhimento. De fato, há tempo para se conversar, trocar ideias, se conectar! Não comprei uma lente ou uma armação, comprei uma experiência de atendimento!</p>
+      <div class="aval-author">
+        <div class="aval-avatar">MB</div>
+        <div>
+          <div class="aval-name">Márcia Melos Battistella</div>
+          <div class="aval-date">Há 1 semana</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="aval-card">
+      <div class="aval-quote-mark">"</div>
+      <div class="aval-stars">★★★★★</div>
+      <p class="aval-text">Atendimento personalizado, com um olhar sensível às demandas do cliente. As meninas são muito cuidadosas e atenciosas! Excelente atendimento!</p>
+      <div class="aval-author">
+        <div class="aval-avatar">MT</div>
+        <div>
+          <div class="aval-name">Mayana Tramontina</div>
+          <div class="aval-date">Há 2 semanas</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="aval-card">
+      <div class="aval-quote-mark">"</div>
+      <div class="aval-stars">★★★★★</div>
+      <p class="aval-text">Sou apaixonada por essa ótica! Atendimento impecável, produtos de qualidade maravilhosa. Faz anos que só trabalho com as Mara e a Jônia — não tenho ideia de mudar não hein!</p>
+      <div class="aval-author">
+        <div class="aval-avatar">GP</div>
+        <div>
+          <div class="aval-name">Grasiela Pedrini</div>
+          <div class="aval-date">Há 6 semanas</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<div class="localizacao" id="localizacao">
+  <div class="loc-info">
+    <div class="section-label">
+      <div class="section-label-line"></div>
+      <span class="section-label-text" style="color:var(--gold)">Onde estamos</span>
+    </div>
+    <h2 class="section-title">Venha nos<br><em style="color:var(--gold-light)">visitar</em></h2>
+
+    <div class="loc-detail">
+      <span class="loc-detail-icon">📍</span>
+      <div class="loc-detail-content">
+        <div class="loc-detail-label">Endereço</div>
+        <div class="loc-detail-value">Av. Silvio Sanson, 1099 – Sala 4 – Centro<br>Guaporé-RS, 99200-000</div>
+      </div>
+    </div>
+
+    <div class="loc-detail">
+      <span class="loc-detail-icon">📞</span>
+      <div class="loc-detail-content">
+        <div class="loc-detail-label">Telefone / WhatsApp</div>
+        <div class="loc-detail-value">(54) 99913-7652</div>
+      </div>
+    </div>
+
+    <div class="loc-detail">
+      <span class="loc-detail-icon">🕐</span>
+      <div class="loc-detail-content">
+        <div class="loc-detail-label">Horários de funcionamento</div>
+        <div class="loc-detail-value">
+          <div class="horarios-grid">
+            <div class="hora-item">
+              <span class="hora-dia">Seg – Sex</span>
+              <span class="hora-time">08:45–11:45 / 13:30–18:30</span>
+            </div>
+            <div class="hora-item">
+              <span class="hora-dia">Sábado</span>
+              <span class="hora-time">08:30–11:45</span>
+            </div>
+            <div class="hora-item">
+              <span class="hora-dia">Domingo</span>
+              <span class="hora-time">Fechado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="loc-detail">
+      <span class="loc-detail-icon">📸</span>
+      <div class="loc-detail-content">
+        <div class="loc-detail-label">Instagram</div>
+        <div class="loc-detail-value">
+          <a href="https://www.instagram.com/oticabahath/" target="_blank" style="color:var(--gold-light);text-decoration:none;">@oticabahath</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="loc-map">
+    <iframe
+      src="https://maps.google.com/maps?q=Av.+Silvio+Sanson,+1099,+Guapor%C3%A9,+RS&output=embed"
+      allowfullscreen=""
+      loading="lazy"
+      title="Localização Ótica Bahath">
+    </iframe>
+  </div>
+</div>
+
+<!-- CTA FINAL -->
+<section class="cta-final">
+  <div class="section-label">
+    <div class="section-label-line"></div>
+    <span class="section-label-text">Vamos conversar</span>
+  </div>
+  <h2 class="section-title">Venha viver uma<br><em>experiência de atendimento</em></h2>
+  <div class="cta-quote">
+    "Não comprei uma lente ou uma armação, comprei uma experiência de atendimento!"
+    <cite>— Márcia Melos Battistella, cliente</cite>
+  </div>
+  <div class="cta-actions">
+    <a href="https://wa.me/5554999137652?text=Ol%C3%A1%2C+vim+do+site!+Quero+conhecer+mais+sobre+a+%C3%93tica+Bahath." class="btn-primary" target="_blank">
+      💬 Falar no WhatsApp
+    </a>
+    <a href="https://www.instagram.com/oticabahath/" class="btn-dark" target="_blank">
+      📸 Ver no Instagram
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <img src="logo.png" alt="Ótica Bahath">
+      <p>Mais de 10 anos transformando o olhar de quem busca qualidade, conforto e estilo em Guaporé-RS.</p>
+    </div>
+    <div>
+      <div class="footer-col-title">Navegação</div>
+      <ul class="footer-links">
+        <li><a href="#diferenciais">Diferenciais</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#avaliacoes">Avaliações</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contato</div>
+      <div class="footer-contact-item">
+        <span>📍</span>
+        <span>Av. Silvio Sanson, 1099 – Sala 4, Centro – Guaporé-RS</span>
+      </div>
+      <div class="footer-contact-item">
+        <span>📞</span>
+        <span>(54) 99913-7652</span>
+      </div>
+      <div class="footer-contact-item">
+        <span>📸</span>
+        <span><a href="https://www.instagram.com/oticabahath/" style="color:inherit;text-decoration:none;" target="_blank">@oticabahath</a></span>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2024 Ótica Bahath Eyewear — Guaporé-RS</span>
+    <div class="footer-social">
+      <a href="https://www.instagram.com/oticabahath/" target="_blank">📸 Instagram</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLUTUANTE -->
+<div class="whatsapp-float">
+  <a href="https://wa.me/5554999137652?text=Ol%C3%A1%2C+vim+do+site!+Quero+conhecer+mais+sobre+a+%C3%93tica+Bahath." target="_blank">
+    <span class="wa-icon">💬</span>
+    Falar no WhatsApp
+  </a>
+</div>
+
+</body>
+</html>
