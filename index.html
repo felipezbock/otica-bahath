@@ -60,12 +60,12 @@
     align-items: center;
     justify-content: space-between;
     padding: 0 5%;
-    height: 70px;
+    height: 60px;
     box-shadow: 0 2px 24px rgba(0,0,0,0.25);
   }
 
   .nav-logo img {
-    height: 44px;
+    height: 176px;
     object-fit: contain;
   }
 
@@ -143,6 +143,14 @@
     z-index: 2;
     padding: 80px 8% 80px 8%;
     max-width: 680px;
+  }
+
+  .hero-logo {
+    margin-bottom: 28px;
+  }
+  .hero-logo img {
+    height: 110px;
+    object-fit: contain;
   }
 
   .hero-eyebrow {
@@ -736,7 +744,7 @@
     margin-bottom: 28px;
   }
 
-  .footer-brand img { height: 46px; margin-bottom: 16px; }
+  .footer-brand img { height: 184px; margin-bottom: 16px; }
   .footer-brand p { color: rgba(255,255,255,0.45); font-size: 13px; font-weight: 300; line-height: 1.7; max-width: 280px; }
 
   .footer-col-title {
@@ -827,6 +835,81 @@
     margin: 0 8%;
   }
 
+  /* ── MARCAS ── */
+  .marcas { background: var(--white); }
+
+  .marcas-rodenstock {
+    margin-top: 56px;
+    margin-bottom: 48px;
+    padding: 40px 48px;
+    background: var(--off-white);
+    border-left: 3px solid var(--gold);
+    max-width: 860px;
+  }
+
+  .rodenstock-text p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--text-muted);
+    font-weight: 300;
+    margin-bottom: 14px;
+  }
+
+  .rodenstock-assinatura {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px !important;
+    font-style: italic;
+    color: var(--navy) !important;
+    font-weight: 400 !important;
+    margin-top: 20px;
+  }
+
+  /* grupos de fotos */
+  .marcas-fotos-grupo {
+    display: grid;
+    gap: 4px;
+    margin-bottom: 4px;
+  }
+
+  .marcas-grupo-quadrado { grid-template-columns: repeat(4, 1fr); }
+  .marcas-grupo-retrato  { grid-template-columns: repeat(3, 1fr); }
+  .marcas-grupo-alto     { grid-template-columns: repeat(5, 1fr); margin-bottom: 32px; }
+
+  .marca-foto-item { overflow: hidden; }
+
+  .marcas-grupo-quadrado .marca-foto-item { height: 260px; }
+  .marcas-grupo-retrato  .marca-foto-item { height: 300px; }
+  .marcas-grupo-alto     .marca-foto-item { height: 360px; }
+
+  .marca-foto-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    filter: saturate(0.85) brightness(0.95);
+    transition: filter 0.4s, transform 0.5s;
+  }
+  .marca-foto-item:hover img { filter: saturate(1) brightness(1); transform: scale(1.03); }
+
+  .marcas-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2px;
+  }
+
+  .marca-item {
+    background: var(--off-white);
+    padding: 22px 16px;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--navy);
+    transition: background 0.2s, color 0.2s;
+  }
+  .marca-item:hover { background: var(--navy); color: var(--gold-light); }
+
   /* ── MODELOS GRID ── */
   .modelos-grid {
     display: grid;
@@ -856,6 +939,15 @@
     grid-template-rows: 420px !important;
   }
   .galeria-dois .gal-item:first-child { grid-row: auto !important; }
+
+  /* ── TEXTO JUSTIFICADO ── */
+  .hero-desc,
+  .section-sub,
+  .dif-text,
+  .serv-text,
+  .rodenstock-text p,
+  .aval-text,
+  .footer-brand p { text-align: justify; }
 
   /* ── TABLET (≤900px) ── */
   @media (max-width: 900px) {
@@ -909,7 +1001,7 @@
 
     /* nav */
     nav { padding: 0 5%; height: 60px; }
-    .nav-logo img { height: 36px; }
+    .nav-logo img { height: 144px; }
     .nav-cta { padding: 8px 14px; font-size: 10px; }
 
     /* hero */
@@ -932,9 +1024,26 @@
     /* serviços */
     .serv-item { padding: 28px 24px; }
 
+    /* marcas */
+    .marcas-rodenstock { padding: 32px 24px; }
+    .marcas-grupo-quadrado { grid-template-columns: 1fr 1fr; }
+    .marcas-grupo-retrato  { grid-template-columns: 1fr 1fr; }
+    .marcas-grupo-alto     { grid-template-columns: repeat(3, 1fr); }
+    .marcas-grupo-quadrado .marca-foto-item { height: 180px; }
+    .marcas-grupo-retrato  .marca-foto-item { height: 200px; }
+    .marcas-grupo-alto     .marca-foto-item { height: 220px; }
+    .marcas-grid { grid-template-columns: repeat(3, 1fr); }
+
     /* modelos */
     .modelos-grid { grid-template-columns: 1fr; }
     .modelo-item { height: 320px; }
+
+    /* marcas */
+    .marcas-grupo-quadrado, .marcas-grupo-retrato, .marcas-grupo-alto { grid-template-columns: 1fr 1fr; }
+    .marcas-grupo-quadrado .marca-foto-item { height: 150px; }
+    .marcas-grupo-retrato  .marca-foto-item { height: 160px; }
+    .marcas-grupo-alto     .marca-foto-item { height: 170px; }
+    .marcas-grid { grid-template-columns: repeat(2, 1fr); }
 
     /* galeria */
     .galeria-grid { grid-template-columns: 1fr; }
@@ -995,12 +1104,10 @@
 
 <!-- NAVBAR -->
 <nav>
-  <a href="#" class="nav-logo">
-    <img src="logo.png" alt="Ótica Bahath Eyewear">
-  </a>
   <ul class="nav-links">
     <li><a href="#diferenciais">Diferenciais</a></li>
     <li><a href="#servicos">Nossos Produtos</a></li>
+    <li><a href="#marcas">Marcas</a></li>
     <li><a href="#galeria">Galeria</a></li>
     <li><a href="#avaliacoes">Avaliações</a></li>
     <li><a href="#localizacao">Localização</a></li>
@@ -1018,9 +1125,12 @@
   </div>
 
   <div class="hero-content">
+    <div class="hero-logo">
+      <img src="logo.png" alt="Ótica Bahath">
+    </div>
     <div class="hero-eyebrow">
       <div class="hero-eyebrow-line"></div>
-      <span class="hero-eyebrow-text">Ótica Bahath Eyewear · Guaporé-RS</span>
+      <span class="hero-eyebrow-text">Ótica Bahath · Guaporé-RS</span>
     </div>
 
     <h1>Ótica em Guaporé</h1>
@@ -1028,7 +1138,7 @@
     <p class="hero-city">Transformamos o seu olhar há mais de 10 anos</p>
 
     <p class="hero-desc">
-      Óculos de grau, óculos de sol e lentes oftálmicas de qualidade, com curadoria de marcas reconhecidas e atendimento que faz você se sentir pessoa — não apenas mais um cliente.
+      Óculos de grau, óculos de sol e lentes oftálmicas de alta qualidade, selecionados por meio de uma criteriosa curadoria de marcas reconhecidas mundialmente. Na Ótica Bahath, aliamos tecnologia, design e inovação a um atendimento personalizado, que acolhe, respeita a individualidade de cada cliente e oferece soluções pensadas para proporcionar conforto, bem-estar e a melhor experiência visual.
     </p>
 
     <div class="hero-actions">
@@ -1063,7 +1173,7 @@
       <span class="section-label-text">Por que a Bahath</span>
     </div>
     <h2 class="section-title">Ótica Bahath: atendimento<br>que vai além dos óculos</h2>
-    <p class="section-sub">Cada cliente merece atenção individual. Aqui você não é apenas mais um cliente, é tratado como pessoa.</p>
+    <p class="section-sub">Acreditamos que cada pessoa é única e, por isso, merece um atendimento individualizado. Na Ótica Bahath, você não é apenas mais um cliente: é recebido com atenção, respeito e dedicação, para que cada escolha seja feita com tranquilidade, confiança e foco nas suas necessidades.</p>
   </div>
 
   <div class="diferenciais-grid">
@@ -1071,7 +1181,7 @@
       <div class="dif-card-bg"></div>
       <div class="dif-card-content">
         <div class="dif-number">01</div>
-        <span class="dif-icon">🤝</span>
+        
         <div class="dif-title">Atendimento humanizado</div>
         <p class="dif-text">Há tempo para conversar, trocar ideias e entender o que você realmente precisa. Aqui você compra uma experiência de atendimento.</p>
       </div>
@@ -1081,7 +1191,7 @@
       <div class="dif-card-bg"></div>
       <div class="dif-card-content">
         <div class="dif-number">02</div>
-        <span class="dif-icon">👁️</span>
+        
         <div class="dif-title">Curadoria de marcas premium</div>
         <p class="dif-text">Seleção criteriosa com Versace, Furla, Calvin Klein, Carrera, Ferragamo, Just Cavalli e Carolina Herrera — entre outras.</p>
       </div>
@@ -1091,7 +1201,7 @@
       <div class="dif-card-bg"></div>
       <div class="dif-card-content">
         <div class="dif-number">03</div>
-        <span class="dif-icon">✨</span>
+        
         <div class="dif-title">Olhar sensível às suas necessidades</div>
         <p class="dif-text">A equipe identifica o que combina com você — seu estilo de vida, suas necessidades visuais e sua personalidade.</p>
       </div>
@@ -1101,7 +1211,7 @@
       <div class="dif-card-bg"></div>
       <div class="dif-card-content">
         <div class="dif-number">04</div>
-        <span class="dif-icon">🏆</span>
+        
         <div class="dif-title">10+ anos em Guaporé</div>
         <p class="dif-text">Mais de uma década de tradição, confiança e relacionamentos duradouros com clientes que só trabalham com a Bahath.</p>
       </div>
@@ -1118,21 +1228,21 @@
     <span class="section-label-text" style="color:var(--gold)">Nossos Produtos</span>
   </div>
   <h2 class="section-title">Óculos de grau, sol<br><em>e lentes em Guaporé</em></h2>
-  <p class="section-sub">Soluções ópticas completas com produtos de qualidade e atenção personalizada.</p>
+  <p class="section-sub">Soluções visuais completas com produtos e marcas de qualidade, junto com a nossa atenção personalizada para te ajudar na melhor escolha.</p>
 
   <div class="servicos-grid">
     <div class="serv-item">
-      <span class="serv-icon">🕶️</span>
+      
       <div class="serv-title">Óculos de Sol</div>
       <p class="serv-text">Armações e lentes solares das melhores marcas do mercado, com proteção UV e estilo.</p>
     </div>
     <div class="serv-item">
-      <span class="serv-icon">🔬</span>
+      
       <div class="serv-title">Óculos de Grau</div>
       <p class="serv-text">Ampla seleção de armações nacionais e importadas para todos os gostos e necessidades visuais.</p>
     </div>
     <div class="serv-item">
-      <span class="serv-icon">💎</span>
+      
       <div class="serv-title">Lentes Oftálmicas</div>
       <p class="serv-text">Lentes selecionadas com qualidade superior para garantir conforto visual e durabilidade.</p>
     </div>
@@ -1149,6 +1259,92 @@
       <img src="modelo3.jpg" alt="Óculos sol Ótica Bahath Guaporé-RS">
     </div>
   </div>
+</section>
+
+<!-- MARCAS -->
+<section class="marcas" id="marcas">
+  <div class="section-label">
+    <div class="section-label-line"></div>
+    <span class="section-label-text">Nossas Marcas</span>
+  </div>
+  <h2 class="section-title">Parceiros que<br><em>fazem a diferença</em></h2>
+
+  <div class="marcas-rodenstock">
+    <div class="rodenstock-text">
+      <p>Somos parceiros da Rodenstock, uma das mais tradicionais e inovadoras fabricantes de lentes oftálmicas do mundo. A marca alemã é referência em pesquisa, tecnologia e precisão óptica, desenvolvendo lentes que proporcionam uma experiência visual mais natural, nítida e confortável.</p>
+      <p>Com tecnologias exclusivas, as lentes Rodenstock são projetadas para oferecer alta qualidade visual, melhor adaptação e desempenho em diferentes situações do dia a dia, seja para leitura, trabalho, direção ou atividades ao ar livre.</p>
+      <p>Na Ótica Bahath, cada cliente recebe uma avaliação cuidadosa para encontrar a combinação ideal entre armação e lentes, garantindo conforto, desempenho visual e confiança em cada detalhe.</p>
+      <p class="rodenstock-assinatura">Ótica Bahath. Cuidando do seu olhar com tecnologia, qualidade e atendimento personalizado.</p>
+    </div>
+  </div>
+
+  <!-- Grupo A: quadradas ~1:1 — Caili + Moschino + Lievissimo + Stepper -->
+  <div class="marcas-fotos-grupo marcas-grupo-quadrado">
+    <div class="marca-foto-item">
+      <img src="marca-caili.jpg" alt="Caili — Ótica Bahath" style="object-position: center bottom;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-moschino.jpg" alt="Moschino — Ótica Bahath" style="object-position: center bottom;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-lievissimo.jpg" alt="Lievissimo — Ótica Bahath" style="object-position: center bottom;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-stepper.jpg" alt="Stepper — Ótica Bahath" style="object-position: center top;">
+    </div>
+  </div>
+
+  <!-- Grupo B: retrato ~0.80–0.84 — Guess + Sting + Michael Kors + Just Cavalli + Versace + Carrera + Max&Co. + Nano -->
+  <div class="marcas-fotos-grupo marcas-grupo-retrato">
+    <div class="marca-foto-item">
+      <img src="marca-guess.jpg" alt="Marciano by Guess — Ótica Bahath" style="object-position: center top;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-sting.jpg" alt="Sting — Ótica Bahath" style="object-position: center top;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-michaelkors.jpg" alt="Michael Kors — Ótica Bahath" style="object-position: center bottom;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-justcavalli.jpg" alt="Just Cavalli — Ótica Bahath" style="object-position: center center;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-versace.jpg" alt="Versace — Ótica Bahath" style="object-position: center bottom;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-carrera.jpg" alt="Carrera — Ótica Bahath" style="object-position: center top;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-maxco.jpg" alt="Max&Co. — Ótica Bahath" style="object-position: center center;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-nano.jpg" alt="Nano Vista — Ótica Bahath" style="object-position: center bottom;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-dutz.jpg" alt="Dutz Eyewear — Ótica Bahath" style="object-position: right top;">
+    </div>
+  </div>
+
+  <!-- Grupo C: alto ~0.74–0.75 — Rodenstock + Armani + Furla + Calvin Klein + Ferragamo -->
+  <div class="marcas-fotos-grupo marcas-grupo-alto">
+    <div class="marca-foto-item">
+      <img src="marca-rodenstock.jpg" alt="Rodenstock — Ótica Bahath" style="object-position: center center;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-armani.jpg" alt="Empório Armani — Ótica Bahath" style="object-position: center bottom;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-furla.jpg" alt="Furla — Ótica Bahath" style="object-position: center bottom;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-calvinklein.jpg" alt="Calvin Klein — Ótica Bahath" style="object-position: center center;">
+    </div>
+    <div class="marca-foto-item">
+      <img src="marca-ferragamo.jpg" alt="Ferragamo — Ótica Bahath" style="object-position: center center;">
+    </div>
+  </div>
+
+
 </section>
 
 <!-- GALERIA -->
@@ -1192,7 +1388,6 @@
         <div class="aval-avatar">MB</div>
         <div>
           <div class="aval-name">Márcia Melos Battistella</div>
-          <div class="aval-date">Há 1 semana</div>
         </div>
       </div>
     </div>
@@ -1205,7 +1400,6 @@
         <div class="aval-avatar">MT</div>
         <div>
           <div class="aval-name">Mayana Tramontina</div>
-          <div class="aval-date">Há 2 semanas</div>
         </div>
       </div>
     </div>
@@ -1218,7 +1412,6 @@
         <div class="aval-avatar">GP</div>
         <div>
           <div class="aval-name">Grasiela Pedrini</div>
-          <div class="aval-date">Há 6 semanas</div>
         </div>
       </div>
     </div>
@@ -1238,7 +1431,7 @@
       <span class="loc-detail-icon">📍</span>
       <div class="loc-detail-content">
         <div class="loc-detail-label">Endereço</div>
-        <div class="loc-detail-value">Av. Silvio Sanson, 1099 – Sala 4 – Centro<br>Guaporé-RS, 99200-000</div>
+        <div class="loc-detail-value">Avenida Silvio Sanson, 1099 - Sala 04, Centro<br>No coração de Guaporé/RS</div>
       </div>
     </div>
 
@@ -1336,7 +1529,7 @@
       <div class="footer-col-title">Contato</div>
       <div class="footer-contact-item">
         <span>📍</span>
-        <span>Av. Silvio Sanson, 1099 – Sala 4, Centro – Guaporé-RS</span>
+        <span>Avenida Silvio Sanson, 1099 - Sala 04, Centro - Guaporé/RS</span>
       </div>
       <div class="footer-contact-item">
         <span>📞</span>
@@ -1349,7 +1542,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <span class="footer-copy">© 2024 Ótica Bahath Eyewear — Guaporé-RS</span>
+    <span class="footer-copy">© 2024 Ótica Bahath — Guaporé-RS</span>
     <div class="footer-social">
       <a href="https://www.instagram.com/oticabahath/" target="_blank">📸 Instagram</a>
     </div>
